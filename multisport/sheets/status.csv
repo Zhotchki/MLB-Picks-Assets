@@ -1,11 +1,11 @@
 Metric,Value,Detail
-Feed updated CT,2026-12-05 18:02:56,Compare this timestamp with current time; Sheets can lag the app.
+Feed updated CT,2026-12-05 20:44:37,Compare this timestamp with current time; Sheets can lag the app.
 App version,0.6.3,
 Model version,weekly-2026-W49,
-Saved forecasts,97943,Full immutable ledger
-Graded forecasts,89748,"Full history; model targets, not wager results"
+Saved forecasts,98740,Full immutable ledger
+Graded forecasts,89923,"Full history; model targets, not wager results"
 Voided forecasts,1332,
-Current forecasts,2695,Snapshot; check game time and source freshness
+Current forecasts,3149,Snapshot; check game time and source freshness
 Matched offers,0,Snapshot only; usable for at most 15 minutes from observation
 Slip status,WAITING_FOR_VERIFIED_PLATFORM_LINES,Use the live app to check current line eligibility
 Next board check CT,,Earliest planned check; may be delayed
@@ -13,7 +13,7 @@ Board check reason,,
 Monthly credits used,0,
 Monthly credit cap,900,
 Results shown,5000,"Latest 5,000 settled forecast rows; full history stays in app ledger"
-Total settled forecasts,91080,Includes graded and void
+Total settled forecasts,91255,Includes graded and void
 Last weekly review,2026-W49,
 Weekly decision,PROMOTED,
 MLB source,CURRENT,LIVE_FORECASTS
