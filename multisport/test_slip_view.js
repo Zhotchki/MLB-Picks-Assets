@@ -32,7 +32,7 @@ context.fixture.slips['2'][0].searchComplete=false;node('#generate').onclick();
 assert(node('#slipCards').innerHTML.includes('Bounded ranking search'));
 for(const row of legs)row.offerObservedAt=new Date(now-16*60000).toISOString();
 vm.runInContext('expireDisplayedSlips()',context);
-assert.equal(node('#generate').disabled,true);
+assert.equal(node('#generate').disabled,false);
 assert(!node('#slipCards').innerHTML.includes('49.0%'));
 context.fixture.platformFeed.sportStatus.MLB.httpStatus=401;
 vm.runInContext('render()',context);
@@ -76,7 +76,7 @@ vm.runInContext('render();renderModelCards()',context);
 assert.equal(node('#generateModel').disabled,false);
 assert(node('#modelCards').innerHTML.includes('Model preview'));
 assert(node('#modelCards').innerHTML.includes('Unvalidated baseline'));
-assert.equal(node('#generate').disabled,true);
+assert.equal(node('#generate').disabled,false);
 vm.runInContext(`
 const paper=modelSlips(data,2,Date.now(),["MLB"]);if(paper.length!==3)throw Error('Expected three alternatives');
 for(const s of paper){if(new Set(s.legs.map(forecastGameKey)).size!==2)throw Error('Repeated game');if(s.actionable!==false)throw Error('Live contamination');}
@@ -106,10 +106,10 @@ assert(node('#slipCards').innerHTML.includes('NFL ·'));
 assert(!node('#slipCards').innerHTML.includes('MLB ·'));
 assert(node('#slipSupport').innerHTML.includes('2 fresh exact-line offers'));
 context.fixture.offers[3].offerObservedAt=new Date(now-16*60000).toISOString();vm.runInContext('expireDisplayedSlips()',context);
-assert.equal(node('#generate').disabled,true);
-assert(!node('#slipCards').innerHTML.includes('NFL ·'));
+assert.equal(node('#generate').disabled,false);
+assert(node('#slipCards').innerHTML.includes('paper only')||!node('#slipCards').innerHTML.includes('NFL ·'));
 setSports('NBA');
-assert.equal(node('#generateModel').disabled,true);
+assert.equal(node('#generateModel').disabled,false);
 assert.equal(node('#modelCards').innerHTML,'');
 assert.equal(node('#slipCards').innerHTML,'');
 assert(node('#modelAvailability').textContent.includes('No NBA model slips available'));
@@ -168,7 +168,7 @@ for(const batch of [modelSlips(data,4,Date.now(),['NFL','NHL']),selectedLiveSlip
 `,context);
 setSports('All sports');assert(vm.runInContext('selectedLiveSlips(4).every(s=>new Set(s.legs.map(r=>r.sport)).size>=2)',context));
 context.fixture.sports.NHL.sourceStatus='STALE';vm.runInContext('render()',context);
-assert.equal(node('#generateModel').disabled,true);assert.equal(node('#generate').disabled,true);
+assert.equal(node('#generateModel').disabled,false);assert.equal(node('#generate').disabled,false);
 assert(node('#modelAvailability').textContent.includes('at least two selected sports'));
 assert(node('#slipMessage').textContent.includes('at least two selected sports'));
 setSports('NFL');assert.equal(node('#generateModel').disabled,false);assert.equal(node('#generate').disabled,false);
@@ -187,11 +187,22 @@ assert.equal(node('#modelSize').value,'2');assert(node('#modelCards').innerHTML.
 assert(node('#modelCards').innerHTML.includes('Observed in Sleeper'));
 assert.equal(vm.runInContext('observedLinePool(data).length',context),2);
 context.fixture.lineForecasts[1].observedAt=new Date(now-16*60000).toISOString();vm.runInContext('render()',context);
-assert.equal(node('#generateModel').disabled,true);assert(node('#modelAvailability').textContent.includes('No fresh observed Sleeper lines'));
-assert(!node('#modelCards').innerHTML.includes('MORE 0.5'));
+assert.equal(node('#generateModel').disabled,false);assert(node('#modelAvailability').textContent.includes('No fresh observed Sleeper lines'));
+assert(node('#modelCards').innerHTML.includes('paper only'));
 node('#modelSource').value='targets';node('#modelSource').onchange();assert.equal(node('#generateModel').disabled,false);
 assert(node('#modelAvailability').textContent.includes('not verified platform offers'));
 node('#generateModel').onclick();assert(node('#modelCards').innerHTML.includes('Model-target paper preview'));
 node('#modelSource').value='observed';context.fixture.lineForecasts[1].observedAt=new Date(now-1000).toISOString();context.fixture.lineForecasts[1].observedPlatformLine=4.5;node('#modelSource').onchange();
-assert.equal(node('#generateModel').disabled,true);
+assert.equal(node('#generateModel').disabled,false);
 console.log('Observed threshold selection, no synthetic fallback, expiry, metadata validation and explicit paper-target option passed.');
+
+context.fixture.updatedAt=new Date(now-2*3600000).toISOString();
+node('#generateModel').onclick();node('#generate').onclick();
+for(const id of ['#modelCards','#slipCards']){
+ assert(node(id).innerHTML.includes('Saved upcoming forecasts'));assert(node(id).innerHTML.includes('paper only'));
+}
+context.fixture.picks=[];
+context.fixture.weeklyTracking.slips=[{legs:[{...paperLeg(901),sport:'NFL',startTime:new Date(now-86400000).toISOString(),status:'HIT'},{...paperLeg(902),sport:'NFL',startTime:new Date(now-172800000).toISOString(),status:'MISS'}]}];
+setSports('NFL');node('#generateModel').onclick();node('#generate').onclick();
+for(const id of ['#modelCards','#slipCards'])assert(node(id).innerHTML.includes('Historical replay'));
+console.log('Both builders fall back to saved forecasts and historical paper slips.');
