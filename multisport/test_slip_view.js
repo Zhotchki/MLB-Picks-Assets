@@ -6,6 +6,7 @@ function setSports(sports){for(const input of sportInputs)input.checked=sports==
 const context=vm.createContext({document:{querySelector:node,querySelectorAll:selector=>selector==='.slip-sport'?sportInputs:selector==='.slip-sport:checked'?sportInputs.filter(input=>input.checked):[],addEventListener:()=>{}},fetch:()=>new Promise(()=>{}),setInterval:()=>{},Date});
 for(const file of ['player_view.js','model_slips.js','eligibility.js','validation_view.js'])vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+assert.match(html,/<select id="modelSource"><option value="targets" selected>/);
 for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))vm.runInContext(match[1],context);
 const now=Date.now(),leg=id=>({sport:'MLB',gameId:id,playerId:id,player:'<Player '+id+'>',prop:'Hits',platformLine:0.5,probability:0.7,platform:'Sleeper',actionable:true,requiresPlatformReview:true,platformOfferType:'unreported',kickoffSource:'OFFICIAL_SCHEDULE',startTime:new Date(now+3600000).toISOString(),offerObservedAt:new Date(now-1000).toISOString()});
 const legs=[leg(1),leg(2)];
@@ -75,6 +76,7 @@ context.fixture.offers=[];context.fixture.slips={};node('#modelSize').value='4';
 vm.runInContext('render();renderModelCards()',context);
 assert.equal(node('#generateModel').disabled,false);
 assert(node('#modelCards').innerHTML.includes('Model preview'));
+assert(node('#modelCards').innerHTML.includes('1+ (equivalent to Over 0.5)'));
 assert(node('#modelCards').innerHTML.includes('Unvalidated baseline'));
 assert.equal(node('#generate').disabled,false);
 vm.runInContext(`
