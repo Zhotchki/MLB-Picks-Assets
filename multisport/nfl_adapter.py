@@ -93,6 +93,7 @@ def collect(now,get_json,model,corrected,root,norm):
         if len(identity)!=1:rejected['player_team_mismatch']+=1;continue
         if row['Market'] not in METRICS and row['Market']!='Rush + Receiving Yards':rejected['unsupported_stat']+=1;continue
         r={'id':f"NFL:{g['game_id']}:{pr['Player ID']}:{row['Market']}:MORE:{line}", 'sport':'NFL', 'gameId':g['game_id'],'playerId':pr['Player ID'],'player':row['Player'],'team':team(row['Team']),'opponent':team(row['Opponent']),'prop':row['Market'],'direction':'MORE','target':line+.5,'modelLine':line,'projection':num(row.get('Model Projection')),'sourceProbability':p,'samples':samples,'startTime':start.isoformat(),'officialGameDate':g['gameday'],'scheduleVerified':True,'homeTeamAbbr':team(g['home_team']),'awayTeamAbbr':team(g['away_team']),'capturedAt':now.isoformat(),'lineupStatus':f'{snaps:.0%} expected snaps','expectedPlayingTime':snaps,'probabilityStatus':'UPSTREAM SHRUNK HISTORY ESTIMATE','platformLine':None,'platform':None,'actionable':False,'resultStatus':'PENDING','season':season,'week':week,'upstreamModelVersion':feed.get('appVersion')}
+        r['position'] = str(identity[0].get('position') or '').strip().upper() or None
         if public_board:
             # New source semantics get separate immutable identities and validation.
             # Upstream board metadata is not a verified offer from this app's provider.

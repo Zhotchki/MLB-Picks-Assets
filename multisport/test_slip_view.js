@@ -1,6 +1,6 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const path=require('path'),root=__dirname,nodes={};
-const node=id=>nodes[id]||(nodes[id]={value:id==='#modelSource'?'targets':id==='#size'?'4':id==='#playerSearch'?'':id==='#playerProp'?'All props':id==='#playerGame'?'All games':id==='#playerMinimum'?'0':'All sports',options:id==='#size'?[2,3,4,5,6,8].map(value=>({value:String(value)})):[],innerHTML:'',textContent:'',hidden:false,disabled:false});
+const node=id=>nodes[id]||(nodes[id]={value:id==='#modelSource'?'targets':id==='#size'?'4':['#playerSearch','#slipDay','#slipProp'].includes(id)?'':id==='#playerProp'?'All props':id==='#playerGame'?'All games':id==='#playerMinimum'?'0':'All sports',options:id==='#size'?[2,3,4,5,6,8].map(value=>({value:String(value)})):[],innerHTML:'',textContent:'',hidden:false,disabled:false});
 const sportInputs=['MLB','NFL','NBA','NHL'].map(value=>({value,checked:value==='MLB'}));
 function setSports(sports){for(const input of sportInputs)input.checked=sports==='All sports'||sports.split(' + ').includes(input.value);sportInputs[0].onchange();}
 const context=vm.createContext({document:{querySelector:node,querySelectorAll:selector=>selector==='.slip-sport'?sportInputs:selector==='.slip-sport:checked'?sportInputs.filter(input=>input.checked):[],addEventListener:()=>{}},fetch:()=>new Promise(()=>{}),setInterval:()=>{},Date});
@@ -208,3 +208,16 @@ context.fixture.weeklyTracking.slips=[{legs:[{...paperLeg(901),sport:'NFL',start
 setSports('NFL');node('#generateModel').onclick();node('#generate').onclick();
 for(const id of ['#modelCards','#slipCards'])assert(node(id).innerHTML.includes('Historical replay'));
 console.log('Both builders fall back to saved forecasts and historical paper slips.');
+node('#slipMin').value='90';node('#slipMin').onchange();node('#generate').onclick();
+assert(!node('#slipCards').innerHTML.includes('Historical replay'));
+node('#resetSlipFilters').onclick();node('#generate').onclick();
+assert(node('#slipCards').innerHTML.includes('Historical replay'));
+node('#slipProp').value='@td';
+assert(vm.runInContext("slipFilters()({prop:'Pass TDs',direction:'MORE',probability:.8})",context));
+assert(!vm.runInContext("slipFilters()({prop:'Pass TDs',direction:'LESS',probability:.8})",context));
+node('#slipDay').value='4';
+assert(vm.runInContext("slipFilters()({prop:'Pass TDs',direction:'MORE',probability:.8,startTime:'2026-12-25T01:00:00Z'})",context));
+
+node('#slipPositions').selectedOptions=[{value:'WR'},{value:'TE'}];
+assert(vm.runInContext("slipFilters()({sport:'NFL',position:'TE',prop:'Pass TDs',direction:'MORE',startTime:'2026-12-25T01:00:00Z'})",context));
+assert(!vm.runInContext("slipFilters()({sport:'NFL',position:'QB',prop:'Pass TDs',direction:'MORE',startTime:'2026-12-25T01:00:00Z'})",context));

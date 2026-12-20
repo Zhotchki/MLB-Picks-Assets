@@ -7,19 +7,19 @@ function observedLinePool(data,now=Date.now()){
   return r.forecastKind==='SLEEPER_LINE'&&r.observedPlatform==='Sleeper'&&r.observedEventId!=null&&r.observedEventId!==''&&Number.isFinite(r.observedPlatformLine)&&r.modelLine===r.observedPlatformLine&&Number.isFinite(age)&&age>=0&&age<=15*60000;
  });
 }
-function modelSlipPool(data,now,sports,source='targets'){
+function modelSlipPool(data,now,sports,source='targets',matches=()=>true){
  const selected=Array.isArray(sports)?new Set(sports):sports==='All sports'?null:new Set([sports]);
- return {pool:(source==='observed'?observedLinePool(data,now):forecastPool(data,now)).filter(r=>r.scheduleVerified===true&&r.direction==='MORE'&&Number.isFinite(r.target)&&(!selected||selected.has(r.sport))),minSports:!selected||selected.size>1?2:1};
+ return {pool:(source==='observed'?observedLinePool(data,now):forecastPool(data,now)).filter(r=>matches(r)&&r.scheduleVerified===true&&r.direction==='MORE'&&Number.isFinite(r.target)&&(!selected||selected.has(r.sport))),minSports:!selected||selected.size>1?2:1};
 }
-function modelSlips(data,size,now=Date.now(),sports='All sports',source='targets'){
- const {pool,minSports}=modelSlipPool(data,now,sports,source);
+function modelSlips(data,size,now=Date.now(),sports='All sports',source='targets',matches=()=>true){
+ const {pool,minSports}=modelSlipPool(data,now,sports,source,matches);
  const fingerprint=modelPoolFingerprint(pool);
  if(!modelSlipCache.has(data))modelSlipCache.set(data,new Map());const cache=modelSlipCache.get(data),key=JSON.stringify([sports,Number(size),minSports,source]);
  const saved=cache.get(key);if(saved?.fingerprint===fingerprint)return saved.slips;
  const slips=rankSlipPool(pool,size,minSports).map(s=>({...s,kind:'MODEL_TEST',actionable:false}));cache.set(key,{fingerprint,slips});return slips;
 }
-function modelSlipSizes(data,now=Date.now(),sports='All sports',source='targets'){
- const {pool,minSports}=modelSlipPool(data,now,sports,source),fingerprint=modelPoolFingerprint(pool);
+function modelSlipSizes(data,now=Date.now(),sports='All sports',source='targets',matches=()=>true){
+ const {pool,minSports}=modelSlipPool(data,now,sports,source,matches),fingerprint=modelPoolFingerprint(pool);
  if(!modelSlipCache.has(data))modelSlipCache.set(data,new Map());const cache=modelSlipCache.get(data),key=JSON.stringify([sports,'sizes',minSports,source]);
  const saved=cache.get(key);if(saved?.fingerprint===fingerprint)return saved.sizes;
  const sets=rankSlipCandidates(pool,8,minSports,true),sizes=[2,3,4,5,6,8].filter(size=>sets[size]?.length);cache.set(key,{fingerprint,sizes});return sizes;
