@@ -1,4 +1,11 @@
 Sport,Player,Team,Prop,Direction,Model line,Frozen probability,Actual,Outcome,Status,Game time CT,Source version,Forecast type
+NFL,Dalton Schultz,HOU,Receptions,MORE,2.5,0.5217737912105921,0.0,0,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dalton Schultz,HOU,Receiving Yards,MORE,24.5,0.5187030589143157,0.0,0,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dalton Schultz,HOU,Receiving Yards,MORE,22.5,0.5454009096006943,0.0,0,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dalton Schultz,HOU,Receiving Yards,MORE,21.5,0.5580900833619258,0.0,0,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dallas Goedert,PHI,Receptions,MORE,3.5,0.3664749476720476,3.0,0,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dallas Goedert,PHI,Receiving Yards,MORE,26.5,0.5261126708288825,39.0,1,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
+NFL,Dallas Goedert,PHI,Receiving Yards,MORE,25.5,0.5364273651897707,39.0,1,GRADED,2026-12-24 19:15:00,nfl-public-board-upstream-v1,Model target
 NBA,Yaxel Lendeborg,GS,Rebounds,MORE,7.5,0.4446979728284095,10.0,1,GRADED,2026-12-23 21:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Yaxel Lendeborg,GS,Rebounds,MORE,5.5,0.7350135971746344,10.0,1,GRADED,2026-12-23 21:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Yaxel Lendeborg,GS,Rebounds,MORE,3.5,0.9322395739923746,10.0,1,GRADED,2026-12-23 21:30:00,nba-counts-minutes-nb-1,Model target
@@ -4992,10 +4999,3 @@ NBA,Immanuel Quickley,TOR,3-Pointers Made,MORE,3.5,0.27365689096565093,4.0,1,GRA
 NBA,Immanuel Quickley,TOR,3-Pointers Made,MORE,2.5,0.4926210208201064,4.0,1,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Immanuel Quickley,TOR,3-Pointers Made,MORE,1.5,0.7410441801931331,4.0,1,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Immanuel Quickley,TOR,3-Pointers Made,MORE,0.5,0.9289412150602818,4.0,1,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,7.5,0.2436751556063509,5.0,0,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,5.5,0.5396981080512326,5.0,0,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,3.5,0.840548121232727,5.0,1,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,1.5,0.9812528895806303,5.0,1,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,11.5,0.01813164294191827,5.0,0,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Rebounds,MORE,9.5,0.07784373105678632,5.0,0,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
-NBA,RJ Barrett,TOR,Points,MORE,34.5,0.013019033558525517,9.0,0,GRADED,2026-12-22 18:00:00,nba-counts-minutes-nb-1,Model target
