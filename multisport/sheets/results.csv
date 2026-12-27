@@ -1,4 +1,55 @@
 Sport,Player,Team,Prop,Direction,Model line,Frozen probability,Actual,Outcome,Status,Game time CT,Source version,Forecast type
+NFL,Baker Mayfield,TB,Rush Yards,MORE,16.5,0.5164378044377165,16.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Rush Yards,MORE,15.5,0.5323158176907044,16.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Yards,MORE,214.5,0.5337729884568128,212.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Yards,MORE,213.5,0.5357778976667069,212.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Yards,MORE,212.5,0.537779997320648,212.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Yards,MORE,211.5,0.5398190845322711,212.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass TDs,MORE,1.5,0.35714285714285715,1.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Completions,MORE,19.5,0.5637998020433789,23.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Attempts,MORE,30.5,0.564131197387551,30.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Pass Attempts,MORE,29.5,0.5781756958584722,30.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Baker Mayfield,TB,Interceptions,MORE,0.5,0.5,0.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Chris Godwin Jr.,TB,Receptions,MORE,2.5,0.46795512358696845,3.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Chris Godwin Jr.,TB,Receptions,MORE,1.5,0.5686457404988086,3.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Chris Godwin Jr.,TB,Receiving Yards,MORE,15.5,0.5436228050186014,46.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Chris Godwin Jr.,TB,Receiving Yards,MORE,11.5,0.590040884599283,46.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Hunter Henry,NE,Receptions,MORE,3.5,0.4501744854746016,2.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Hunter Henry,NE,Receiving Yards,MORE,32.5,0.5606920113763506,17.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Hunter Henry,NE,Receiving Yards,MORE,31.5,0.5733218423791605,17.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Hunter Henry,NE,Receiving Yards,MORE,30.5,0.585492360067542,17.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Yards,MORE,215.5,0.5151800251155982,35.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Yards,MORE,214.5,0.5190542190473586,35.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Yards,MORE,212.5,0.5267849222810149,35.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Yards,MORE,211.5,0.5306777109443471,35.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass TDs,MORE,1.5,0.5,1.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Completions,MORE,19.5,0.4258059198124364,3.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Pass Attempts,MORE,30.5,0.40615416963134005,3.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Geno Smith,NYJ,Interceptions,MORE,0.5,0.42857142857142855,0.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,David Njoku,LAC,Receptions,MORE,3.5,0.3423958460944775,2.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,David Njoku,LAC,Receptions,MORE,2.5,0.4593623860380883,2.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,David Njoku,LAC,Receiving Yards,MORE,22.5,0.5142922655558407,21.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Mark Andrews,BAL,Receptions,MORE,2.5,0.43325256193432393,5.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Mark Andrews,BAL,Receiving Yards,MORE,24.5,0.41895568297031494,39.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Mark Andrews,BAL,Receiving Yards,MORE,23.5,0.4290454019022529,39.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Mark Andrews,BAL,Receiving Yards,MORE,22.5,0.4392349711802514,39.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Rush Yards,MORE,6.5,0.45191908851443724,13.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Yards,MORE,229.5,0.558527916656322,217.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Yards,MORE,228.5,0.5617096520825395,217.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Yards,MORE,227.5,0.5648167853172236,217.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Yards,MORE,226.5,0.5679421237676449,217.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Yards,MORE,225.5,0.5710232069574456,217.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass TDs,MORE,1.5,0.2857142857142857,1.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Completions,MORE,19.5,0.5643517953429642,22.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Attempts,MORE,34.5,0.5117882142423197,33.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Pass Attempts,MORE,33.5,0.5357141390398238,33.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Jacoby Brissett,BAL,Interceptions,MORE,0.5,0.6428571428571429,1.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Rush Yards,MORE,60.5,0.5387212016713886,24.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Rush Yards,MORE,59.5,0.5468016187432657,24.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Rush Attempts,MORE,15.5,0.5372137299754692,17.0,1,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Rush + Receiving Yards,MORE,72.5,0.4943896690658368,24.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Receptions,MORE,1.5,0.45105974395628545,0.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Derrick Henry,BAL,Receiving Yards,MORE,8.5,0.39607779683553734,0.0,0,GRADED,2026-12-27 12:00:00,nfl-public-board-upstream-v1,Model target
 NBA,Keaton Wagler,LAC,Rebounds,MORE,7.5,0.0933051367774389,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Keaton Wagler,LAC,Rebounds,MORE,5.5,0.2396740582548118,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Keaton Wagler,LAC,Rebounds,MORE,3.5,0.5104199282549259,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
@@ -4948,54 +4999,3 @@ NBA,Luka Doncic,LAL,Points,MORE,34.5,0.5266345231139066,24.0,0,GRADED,2026-12-23
 NBA,Luka Doncic,LAL,Points,MORE,29.5,0.7512527108801021,24.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Luka Doncic,LAL,Points,MORE,24.5,0.910496126970537,24.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Luka Doncic,LAL,Points,MORE,19.5,0.9811652111334438,24.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Points,MORE,14.5,0.99,24.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Points,MORE,9.5,0.99,24.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Assists,MORE,7.5,0.5658191462834623,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Assists,MORE,5.5,0.818842461319571,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Assists,MORE,3.5,0.9600979007841095,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Assists,MORE,1.5,0.99,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,Assists,MORE,9.5,0.30329728337155826,8.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,3-Pointers Made,MORE,4.5,0.5055377660369244,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,3-Pointers Made,MORE,3.5,0.6904411405392978,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,3-Pointers Made,MORE,2.5,0.847779183346181,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,3-Pointers Made,MORE,1.5,0.9481907893306197,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Luka Doncic,LAL,3-Pointers Made,MORE,0.5,0.99,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,7.5,0.10267216307860672,7.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,5.5,0.30371956709681214,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,3.5,0.6388923029404034,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,1.5,0.9245382387358005,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,11.5,0.01,7.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Rebounds,MORE,9.5,0.02611706851081408,7.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,34.5,0.15457348084984324,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,29.5,0.2988201386918483,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,24.5,0.5043614015039435,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,19.5,0.7308344499369357,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,14.5,0.9052904179621653,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Points,MORE,9.5,0.9843362033851715,39.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Assists,MORE,7.5,0.3119195304591659,7.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Assists,MORE,5.5,0.595155545088923,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Assists,MORE,3.5,0.8595800969271654,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Assists,MORE,1.5,0.9824726315852281,7.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,Assists,MORE,9.5,0.12507420349201448,7.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,3-Pointers Made,MORE,4.5,0.2396037566635213,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,3-Pointers Made,MORE,3.5,0.37230388013499094,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,3-Pointers Made,MORE,2.5,0.5444028754049203,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,3-Pointers Made,MORE,1.5,0.7374692859758532,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamal Murray,DEN,3-Pointers Made,MORE,0.5,0.9080141207985452,8.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,7.5,0.01,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,5.5,0.031201276453130533,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,3.5,0.19731674199786797,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,1.5,0.6561201872069626,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,11.5,0.01,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Rebounds,MORE,9.5,0.01,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,34.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,29.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,24.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,19.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,14.5,0.04025972893933383,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Points,MORE,9.5,0.18866926272287876,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Assists,MORE,3.5,0.020752376679311513,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Assists,MORE,1.5,0.23889046895654187,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
