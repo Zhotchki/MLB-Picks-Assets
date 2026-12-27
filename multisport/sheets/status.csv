@@ -1,9 +1,9 @@
 Metric,Value,Detail
-Feed updated CT,2026-12-26 21:45:22,Compare this timestamp with current time; Sheets can lag the app.
+Feed updated CT,2026-12-26 21:57:08,Compare this timestamp with current time; Sheets can lag the app.
 App version,0.6.3,
 Model version,weekly-2026-W49,
 Saved forecasts,144193,Full immutable ledger
-Graded forecasts,130486,"Full history; model targets, not wager results"
+Graded forecasts,130998,"Full history; model targets, not wager results"
 Voided forecasts,2185,
 Current forecasts,4932,Snapshot; check game time and source freshness
 Matched offers,0,Snapshot only; usable for at most 15 minutes from observation
@@ -13,7 +13,7 @@ Board check reason,,
 Monthly credits used,0,
 Monthly credit cap,900,
 Results shown,5000,"Latest 5,000 settled forecast rows; full history stays in app ledger"
-Total settled forecasts,132671,Includes graded and void
+Total settled forecasts,133183,Includes graded and void
 Last weekly review,2026-W52,
 Weekly decision,KEPT_CURRENT_MODEL,
 MLB source,CURRENT,LIVE_FORECASTS
