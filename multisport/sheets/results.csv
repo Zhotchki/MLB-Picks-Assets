@@ -1,4 +1,363 @@
 Sport,Player,Team,Prop,Direction,Model line,Frozen probability,Actual,Outcome,Status,Game time CT,Source version,Forecast type
+NBA,Keaton Wagler,LAC,Rebounds,MORE,7.5,0.0933051367774389,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Rebounds,MORE,5.5,0.2396740582548118,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Rebounds,MORE,3.5,0.5104199282549259,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Rebounds,MORE,1.5,0.8383075426552329,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Rebounds,MORE,11.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Rebounds,MORE,9.5,0.031686339467952074,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,34.5,0.01,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,29.5,0.01,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,24.5,0.03184681859783611,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,19.5,0.12263331593860172,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,14.5,0.3573463196862223,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Points,MORE,9.5,0.7233050341834465,7.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Assists,MORE,7.5,0.01,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Assists,MORE,5.5,0.06755444194709459,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Assists,MORE,3.5,0.3142362432893713,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Assists,MORE,1.5,0.7736001787860052,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,Assists,MORE,9.5,0.01,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,3-Pointers Made,MORE,4.5,0.029911197231836772,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,3-Pointers Made,MORE,3.5,0.08179516370317819,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,3-Pointers Made,MORE,2.5,0.20052795756103237,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,3-Pointers Made,MORE,1.5,0.4258285739367951,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Keaton Wagler,LAC,3-Pointers Made,MORE,0.5,0.7444864790500756,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,7.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,5.5,0.053458447189869585,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,3.5,0.27678858875995016,5.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,1.5,0.7437170978080039,5.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Rebounds,MORE,9.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,34.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,29.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,24.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,19.5,0.033152247552878045,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,14.5,0.16273448100265653,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Points,MORE,9.5,0.5161816364580976,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Assists,MORE,7.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Assists,MORE,5.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Assists,MORE,3.5,0.028425571749229994,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Assists,MORE,1.5,0.31386116539169184,2.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,Assists,MORE,9.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,3-Pointers Made,MORE,4.5,0.027561940982054778,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,3-Pointers Made,MORE,3.5,0.08831198965864973,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,3-Pointers Made,MORE,2.5,0.2340852004185272,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,3-Pointers Made,MORE,1.5,0.4964285578086737,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Jaylen Wells,MEM,3-Pointers Made,MORE,0.5,0.8111824910266839,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,7.5,0.41579529916773195,6.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,5.5,0.6317087519967799,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,3.5,0.839593556818088,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,1.5,0.9679134971342863,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,11.5,0.1309429762930665,6.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Rebounds,MORE,9.5,0.24442079241784453,6.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,34.5,0.021220042336314693,15.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,29.5,0.061898775491635694,15.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,24.5,0.15891761352323508,15.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,19.5,0.34747784671744997,15.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,14.5,0.6214909144879175,15.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Points,MORE,9.5,0.8769574084544364,15.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Assists,MORE,7.5,0.025540500282460243,6.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Assists,MORE,5.5,0.12508897179510226,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Assists,MORE,3.5,0.41101140168525707,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Assists,MORE,1.5,0.8229224899023505,6.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,Assists,MORE,9.5,0.01,6.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,3-Pointers Made,MORE,4.5,0.11050612392820813,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,3-Pointers Made,MORE,3.5,0.22903063574224902,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,3-Pointers Made,MORE,2.5,0.4199697614637622,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,3-Pointers Made,MORE,1.5,0.6653390441959034,2.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Cedric Coward,MEM,3-Pointers Made,MORE,0.5,0.8898262338641086,2.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,7.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,5.5,0.04705170614376741,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,3.5,0.25806209046035467,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,1.5,0.727290285667384,2.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,11.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Rebounds,MORE,9.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,34.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,29.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,24.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,19.5,0.01,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,14.5,0.06435203550137159,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Points,MORE,9.5,0.2950590011284503,5.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Assists,MORE,7.5,0.02649781815417629,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Assists,MORE,5.5,0.11973097936722554,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Assists,MORE,3.5,0.3856428795252169,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Assists,MORE,1.5,0.7962274291763437,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,Assists,MORE,9.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,3-Pointers Made,MORE,4.5,0.01,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,3-Pointers Made,MORE,3.5,0.03004813397834305,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,3-Pointers Made,MORE,2.5,0.11103653354623066,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,3-Pointers Made,MORE,1.5,0.321280972603046,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Javon Small,MEM,3-Pointers Made,MORE,0.5,0.685141512220719,1.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,7.5,0.525199037287968,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,5.5,0.7728926531687779,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,3.5,0.937716376024352,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,1.5,0.99,4.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,11.5,0.1317627289097466,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Rebounds,MORE,9.5,0.29013444728328786,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,34.5,0.01,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,29.5,0.01,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,24.5,0.011552005046750913,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,19.5,0.049706729890588,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,14.5,0.17731950842786048,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Points,MORE,9.5,0.4810988375753259,9.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Assists,MORE,3.5,0.03361560410493836,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Assists,MORE,1.5,0.2628434607511996,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,3-Pointers Made,MORE,4.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,3-Pointers Made,MORE,3.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,3-Pointers Made,MORE,2.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,3-Pointers Made,MORE,1.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Zach Edey,MEM,3-Pointers Made,MORE,0.5,0.07791905129941201,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,7.5,0.08315484271784723,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,5.5,0.2898850685787505,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,3.5,0.6505411935603375,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,1.5,0.9367580748077823,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,11.5,0.01,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Rebounds,MORE,9.5,0.016136565529510816,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,34.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,29.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,24.5,0.01,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,19.5,0.043339830013125136,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,14.5,0.1916444496951033,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Points,MORE,9.5,0.5550788801392195,4.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Assists,MORE,3.5,0.01894959869987023,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Assists,MORE,1.5,0.13680340931896362,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,3-Pointers Made,MORE,4.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,3-Pointers Made,MORE,3.5,0.012435069215178007,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,3-Pointers Made,MORE,2.5,0.05524353072245636,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,3-Pointers Made,MORE,1.5,0.20048159768438745,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Isaiah Stewart,MEM,3-Pointers Made,MORE,0.5,0.5501381855927366,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,7.5,0.07146861443216523,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,5.5,0.25614055781523937,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,3.5,0.6058820538375423,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,1.5,0.9192804271363298,2.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,11.5,0.01,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Rebounds,MORE,9.5,0.01397465977747725,2.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,34.5,0.01,14.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,29.5,0.01,14.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,24.5,0.019831995436913163,14.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,19.5,0.06865964790652967,14.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,14.5,0.20534580981749584,14.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Points,MORE,9.5,0.4952173767469451,14.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Assists,MORE,3.5,0.06479346486811488,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Assists,MORE,1.5,0.43990034853989735,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,3-Pointers Made,MORE,4.5,0.027379310449256455,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,3-Pointers Made,MORE,3.5,0.07750206878955668,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,3-Pointers Made,MORE,2.5,0.19518805906865588,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,3-Pointers Made,MORE,1.5,0.422098880417915,1.0,0,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NBA,Brook Lopez,LAC,3-Pointers Made,MORE,0.5,0.7443569318016661,1.0,1,GRADED,2026-12-26 21:30:00,nba-counts-minutes-nb-1,Model target
+NHL,Ivar Stenberg,SJS,Shots on Goal,MORE,4.5,0.048422573594297136,6.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ivar Stenberg,SJS,Shots on Goal,MORE,3.5,0.12588905179913035,6.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ivar Stenberg,SJS,Shots on Goal,MORE,2.5,0.2840360811361444,6.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ivar Stenberg,SJS,Shots on Goal,MORE,1.5,0.5387448986337829,6.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ivar Stenberg,SJS,Shots on Goal,MORE,0.5,0.8272021835189222,6.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Connelly,VGK,Shots on Goal,MORE,4.5,0.15865031216558012,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Connelly,VGK,Shots on Goal,MORE,3.5,0.2627629626799496,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Connelly,VGK,Shots on Goal,MORE,2.5,0.4155261152419536,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Connelly,VGK,Shots on Goal,MORE,1.5,0.6170765880622382,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Connelly,VGK,Shots on Goal,MORE,0.5,0.8383757827955893,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Macklin Celebrini,SJS,Shots on Goal,MORE,4.5,0.2589422234567329,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Macklin Celebrini,SJS,Shots on Goal,MORE,3.5,0.4453090398307541,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Macklin Celebrini,SJS,Shots on Goal,MORE,2.5,0.6634869451702932,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Macklin Celebrini,SJS,Shots on Goal,MORE,1.5,0.8550510845292688,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Macklin Celebrini,SJS,Shots on Goal,MORE,0.5,0.9671822661330636,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Will Smith,SJS,Shots on Goal,MORE,4.5,0.08838722884607275,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Will Smith,SJS,Shots on Goal,MORE,3.5,0.2020381263946054,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Will Smith,SJS,Shots on Goal,MORE,2.5,0.3971539336625508,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Will Smith,SJS,Shots on Goal,MORE,1.5,0.6555011178505536,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Will Smith,SJS,Shots on Goal,MORE,0.5,0.8901955345799728,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Luca Cagnoni,SJS,Shots on Goal,MORE,4.5,0.02026663777494797,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Luca Cagnoni,SJS,Shots on Goal,MORE,3.5,0.07009885507269764,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Luca Cagnoni,SJS,Shots on Goal,MORE,2.5,0.19996329140189473,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Luca Cagnoni,SJS,Shots on Goal,MORE,1.5,0.4537866120008809,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Luca Cagnoni,SJS,Shots on Goal,MORE,0.5,0.7845226723676042,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kiefer Sherwood,SJS,Shots on Goal,MORE,4.5,0.052605058490025614,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kiefer Sherwood,SJS,Shots on Goal,MORE,3.5,0.1427806090431546,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kiefer Sherwood,SJS,Shots on Goal,MORE,2.5,0.32317966899970774,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kiefer Sherwood,SJS,Shots on Goal,MORE,1.5,0.5938502163397608,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kiefer Sherwood,SJS,Shots on Goal,MORE,0.5,0.8645927402199047,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mason Marchment,SJS,Shots on Goal,MORE,4.5,0.03863757951059388,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mason Marchment,SJS,Shots on Goal,MORE,3.5,0.10827306523825708,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mason Marchment,SJS,Shots on Goal,MORE,2.5,0.2597850556289627,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mason Marchment,SJS,Shots on Goal,MORE,1.5,0.5162311805621178,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mason Marchment,SJS,Shots on Goal,MORE,0.5,0.8167887036874557,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mitch Marner,VGK,Shots on Goal,MORE,4.5,0.125765451554546,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mitch Marner,VGK,Shots on Goal,MORE,3.5,0.2474142037064796,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mitch Marner,VGK,Shots on Goal,MORE,2.5,0.4363113567297062,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mitch Marner,VGK,Shots on Goal,MORE,1.5,0.6741120556977458,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mitch Marner,VGK,Shots on Goal,MORE,0.5,0.8912691781731366,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jack Eichel,VGK,Shots on Goal,MORE,4.5,0.2417628947501571,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jack Eichel,VGK,Shots on Goal,MORE,3.5,0.42491952029627755,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jack Eichel,VGK,Shots on Goal,MORE,2.5,0.6453361108925305,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jack Eichel,VGK,Shots on Goal,MORE,1.5,0.8442784366146314,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jack Eichel,VGK,Shots on Goal,MORE,0.5,0.9639852422794716,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alexander Wennberg,SJS,Shots on Goal,MORE,4.5,0.029858180370106235,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alexander Wennberg,SJS,Shots on Goal,MORE,3.5,0.07488321948950516,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alexander Wennberg,SJS,Shots on Goal,MORE,2.5,0.17529329006674288,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alexander Wennberg,SJS,Shots on Goal,MORE,1.5,0.37253032641095496,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alexander Wennberg,SJS,Shots on Goal,MORE,0.5,0.6853931534110052,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tomas Hertl,VGK,Shots on Goal,MORE,4.5,0.10247425432500001,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tomas Hertl,VGK,Shots on Goal,MORE,3.5,0.2321687829380491,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tomas Hertl,VGK,Shots on Goal,MORE,2.5,0.44376077389166246,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tomas Hertl,VGK,Shots on Goal,MORE,1.5,0.7026643555297782,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tomas Hertl,VGK,Shots on Goal,MORE,0.5,0.913860328442696,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,William Karlsson,VGK,Shots on Goal,MORE,4.5,0.05533524134621337,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,William Karlsson,VGK,Shots on Goal,MORE,3.5,0.14820188689530855,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,William Karlsson,VGK,Shots on Goal,MORE,2.5,0.3312535212521289,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,William Karlsson,VGK,Shots on Goal,MORE,1.5,0.6018665651704806,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,William Karlsson,VGK,Shots on Goal,MORE,0.5,0.8685724404319077,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mark Stone,VGK,Shots on Goal,MORE,4.5,0.05123664408877859,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mark Stone,VGK,Shots on Goal,MORE,3.5,0.1332004493394343,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mark Stone,VGK,Shots on Goal,MORE,2.5,0.29812669397105196,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mark Stone,VGK,Shots on Goal,MORE,1.5,0.5570334991099022,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mark Stone,VGK,Shots on Goal,MORE,0.5,0.8393483637810683,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tyler Toffoli,SJS,Shots on Goal,MORE,4.5,0.03933840380935838,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tyler Toffoli,SJS,Shots on Goal,MORE,3.5,0.11515221422426347,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tyler Toffoli,SJS,Shots on Goal,MORE,2.5,0.2800017202227897,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tyler Toffoli,SJS,Shots on Goal,MORE,1.5,0.5488382238812519,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Tyler Toffoli,SJS,Shots on Goal,MORE,0.5,0.8411171937676908,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Logan Cooley,UTA,Shots on Goal,MORE,4.5,0.06349967380754173,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Logan Cooley,UTA,Shots on Goal,MORE,3.5,0.14919735970187387,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Logan Cooley,UTA,Shots on Goal,MORE,2.5,0.31110637256292895,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Logan Cooley,UTA,Shots on Goal,MORE,1.5,0.558825402944494,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Logan Cooley,UTA,Shots on Goal,MORE,0.5,0.8333952926162589,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brandt Clarke,LAK,Shots on Goal,MORE,4.5,0.06026264426222694,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brandt Clarke,LAK,Shots on Goal,MORE,3.5,0.14496769644253316,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brandt Clarke,LAK,Shots on Goal,MORE,2.5,0.30745959705351855,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brandt Clarke,LAK,Shots on Goal,MORE,1.5,0.5577916531922862,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brandt Clarke,LAK,Shots on Goal,MORE,0.5,0.834480951989476,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Dylan Guenther,UTA,Shots on Goal,MORE,4.5,0.1279076837784694,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Dylan Guenther,UTA,Shots on Goal,MORE,3.5,0.2721416558217393,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Dylan Guenther,UTA,Shots on Goal,MORE,2.5,0.4908996746637455,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Dylan Guenther,UTA,Shots on Goal,MORE,1.5,0.7397405170624581,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Dylan Guenther,UTA,Shots on Goal,MORE,0.5,0.9284475495283865,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alex Laferriere,LAK,Shots on Goal,MORE,4.5,0.18798221268250637,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alex Laferriere,LAK,Shots on Goal,MORE,3.5,0.35708154639006207,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alex Laferriere,LAK,Shots on Goal,MORE,2.5,0.581109571877792,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alex Laferriere,LAK,Shots on Goal,MORE,1.5,0.8037090128551654,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Alex Laferriere,LAK,Shots on Goal,MORE,0.5,0.951162323709356,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Quinton Byfield,LAK,Shots on Goal,MORE,4.5,0.14143463653025778,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Quinton Byfield,LAK,Shots on Goal,MORE,3.5,0.2830728616539627,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Quinton Byfield,LAK,Shots on Goal,MORE,2.5,0.49282795358840237,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Quinton Byfield,LAK,Shots on Goal,MORE,1.5,0.7331586551302052,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Quinton Byfield,LAK,Shots on Goal,MORE,0.5,0.9227207719626173,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Barrett Hayton,UTA,Shots on Goal,MORE,4.5,0.052165689414622074,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Barrett Hayton,UTA,Shots on Goal,MORE,3.5,0.14190056276801033,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Barrett Hayton,UTA,Shots on Goal,MORE,2.5,0.3218576338204746,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Barrett Hayton,UTA,Shots on Goal,MORE,1.5,0.5925262118067071,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Barrett Hayton,UTA,Shots on Goal,MORE,0.5,0.8639297514791612,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Moore,LAK,Shots on Goal,MORE,4.5,0.06569768274245469,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Moore,LAK,Shots on Goal,MORE,3.5,0.1681030974327784,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Moore,LAK,Shots on Goal,MORE,2.5,0.35992513533173276,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Moore,LAK,Shots on Goal,MORE,1.5,0.6294105990763423,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Trevor Moore,LAK,Shots on Goal,MORE,0.5,0.8818057043349723,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikhail Sergachev,UTA,Shots on Goal,MORE,4.5,0.03677625775658122,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikhail Sergachev,UTA,Shots on Goal,MORE,3.5,0.10728809571282993,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikhail Sergachev,UTA,Shots on Goal,MORE,2.5,0.2632646153683871,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikhail Sergachev,UTA,Shots on Goal,MORE,1.5,0.5260953913668611,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikhail Sergachev,UTA,Shots on Goal,MORE,0.5,0.8260581436365625,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Clayton Keller,UTA,Shots on Goal,MORE,4.5,0.1041059919606413,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Clayton Keller,UTA,Shots on Goal,MORE,3.5,0.22976175649979125,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Clayton Keller,UTA,Shots on Goal,MORE,2.5,0.4345694906467473,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Clayton Keller,UTA,Shots on Goal,MORE,1.5,0.6898837855108549,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Clayton Keller,UTA,Shots on Goal,MORE,0.5,0.9063479765209987,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Artemi Panarin,LAK,Shots on Goal,MORE,4.5,0.1194452819833125,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Artemi Panarin,LAK,Shots on Goal,MORE,3.5,0.2591603677856793,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Artemi Panarin,LAK,Shots on Goal,MORE,2.5,0.4759640943462914,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Artemi Panarin,LAK,Shots on Goal,MORE,1.5,0.7282839614921575,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Artemi Panarin,LAK,Shots on Goal,MORE,0.5,0.9240533988737564,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Adrian Kempe,LAK,Shots on Goal,MORE,4.5,0.19454658375144085,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Adrian Kempe,LAK,Shots on Goal,MORE,3.5,0.3479003791161944,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Adrian Kempe,LAK,Shots on Goal,MORE,2.5,0.5535922792283835,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Adrian Kempe,LAK,Shots on Goal,MORE,1.5,0.7718347414518324,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Adrian Kempe,LAK,Shots on Goal,MORE,0.5,0.9351439426563886,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Nick Schmaltz,UTA,Shots on Goal,MORE,4.5,0.1337558208441767,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Nick Schmaltz,UTA,Shots on Goal,MORE,3.5,0.25258091574294705,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Nick Schmaltz,UTA,Shots on Goal,MORE,2.5,0.434310697449644,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Nick Schmaltz,UTA,Shots on Goal,MORE,1.5,0.6648571081714951,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Nick Schmaltz,UTA,Shots on Goal,MORE,0.5,0.8829589298224628,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kevin Fiala,LAK,Shots on Goal,MORE,4.5,0.05997881813497907,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kevin Fiala,LAK,Shots on Goal,MORE,3.5,0.15724570066611077,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kevin Fiala,LAK,Shots on Goal,MORE,2.5,0.34446441878709066,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kevin Fiala,LAK,Shots on Goal,MORE,1.5,0.6147325267706406,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Kevin Fiala,LAK,Shots on Goal,MORE,0.5,0.8748377517400321,5.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Vincent Trocheck,UTA,Shots on Goal,MORE,4.5,0.05570767343905225,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Vincent Trocheck,UTA,Shots on Goal,MORE,3.5,0.1332274488085884,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Vincent Trocheck,UTA,Shots on Goal,MORE,2.5,0.2847405607355181,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Vincent Trocheck,UTA,Shots on Goal,MORE,1.5,0.5274020191612838,1.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Vincent Trocheck,UTA,Shots on Goal,MORE,0.5,0.8129307475016405,1.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Erik Haula,LAK,Shots on Goal,MORE,4.5,0.04659375370565,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Erik Haula,LAK,Shots on Goal,MORE,3.5,0.10769553926255981,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Erik Haula,LAK,Shots on Goal,MORE,2.5,0.23085591404203099,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Erik Haula,LAK,Shots on Goal,MORE,1.5,0.44644362940270077,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Erik Haula,LAK,Shots on Goal,MORE,0.5,0.7452067794855326,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matvei Gridin,CGY,Shots on Goal,MORE,4.5,0.10418754676747177,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matvei Gridin,CGY,Shots on Goal,MORE,3.5,0.21949344892183942,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matvei Gridin,CGY,Shots on Goal,MORE,2.5,0.40854873511140777,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matvei Gridin,CGY,Shots on Goal,MORE,1.5,0.6556620474060133,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matvei Gridin,CGY,Shots on Goal,MORE,0.5,0.8854592925294043,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Liam Ohgren,VAN,Shots on Goal,MORE,4.5,0.05239294572069575,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Liam Ohgren,VAN,Shots on Goal,MORE,3.5,0.12443546092493296,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Liam Ohgren,VAN,Shots on Goal,MORE,2.5,0.2670735997078262,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Liam Ohgren,VAN,Shots on Goal,MORE,1.5,0.5024548156778619,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Liam Ohgren,VAN,Shots on Goal,MORE,0.5,0.7938332838409743,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jonathan Lekkerimäki,VAN,Shots on Goal,MORE,4.5,0.017141580993490058,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jonathan Lekkerimäki,VAN,Shots on Goal,MORE,3.5,0.06177741508171053,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jonathan Lekkerimäki,VAN,Shots on Goal,MORE,2.5,0.18334177722030642,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jonathan Lekkerimäki,VAN,Shots on Goal,MORE,1.5,0.4316494616855937,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Jonathan Lekkerimäki,VAN,Shots on Goal,MORE,0.5,0.7697787460681207,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matt Coronato,CGY,Shots on Goal,MORE,4.5,0.07259397254376465,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matt Coronato,CGY,Shots on Goal,MORE,3.5,0.18082511221028463,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matt Coronato,CGY,Shots on Goal,MORE,2.5,0.3775282920478953,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matt Coronato,CGY,Shots on Goal,MORE,1.5,0.645649886332902,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Matt Coronato,CGY,Shots on Goal,MORE,0.5,0.8892968179899711,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Marco Rossi,VAN,Shots on Goal,MORE,4.5,0.06349193813205045,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Marco Rossi,VAN,Shots on Goal,MORE,3.5,0.1308541414626243,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Marco Rossi,VAN,Shots on Goal,MORE,2.5,0.2553387500649621,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Marco Rossi,VAN,Shots on Goal,MORE,1.5,0.46150058904788394,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Marco Rossi,VAN,Shots on Goal,MORE,0.5,0.7442231345507607,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Drew O'Connor,VAN,Shots on Goal,MORE,4.5,0.09479409227656055,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Drew O'Connor,VAN,Shots on Goal,MORE,3.5,0.18879351835358116,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Drew O'Connor,VAN,Shots on Goal,MORE,2.5,0.34725166781268735,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Drew O'Connor,VAN,Shots on Goal,MORE,1.5,0.5755328585304575,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Drew O'Connor,VAN,Shots on Goal,MORE,0.5,0.8303162235932662,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Yegor Sharangovich,CGY,Shots on Goal,MORE,4.5,0.03198194753162342,4.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Yegor Sharangovich,CGY,Shots on Goal,MORE,3.5,0.09044092137298254,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Yegor Sharangovich,CGY,Shots on Goal,MORE,2.5,0.22341899376909302,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Yegor Sharangovich,CGY,Shots on Goal,MORE,1.5,0.4653991507832975,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Yegor Sharangovich,CGY,Shots on Goal,MORE,0.5,0.7799056312335595,4.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Linus Karlsson,VAN,Shots on Goal,MORE,4.5,0.0480861043481986,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Linus Karlsson,VAN,Shots on Goal,MORE,3.5,0.11846747543254932,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Linus Karlsson,VAN,Shots on Goal,MORE,2.5,0.26136178203574745,2.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Linus Karlsson,VAN,Shots on Goal,MORE,1.5,0.5002591100911763,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Linus Karlsson,VAN,Shots on Goal,MORE,0.5,0.7954344795211561,2.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Joel Farabee,CGY,Shots on Goal,MORE,4.5,0.08460196276816256,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Joel Farabee,CGY,Shots on Goal,MORE,3.5,0.20213103789543507,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Joel Farabee,CGY,Shots on Goal,MORE,2.5,0.40588607792598075,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Joel Farabee,CGY,Shots on Goal,MORE,1.5,0.670817008588615,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Joel Farabee,CGY,Shots on Goal,MORE,0.5,0.9004666179471444,0.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brock Boeser,VAN,Shots on Goal,MORE,4.5,0.0370838871110204,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brock Boeser,VAN,Shots on Goal,MORE,3.5,0.11020945421111605,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brock Boeser,VAN,Shots on Goal,MORE,2.5,0.27187422315632226,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brock Boeser,VAN,Shots on Goal,MORE,1.5,0.5399285291386491,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Brock Boeser,VAN,Shots on Goal,MORE,0.5,0.836233495786517,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ryan Strome,CGY,Shots on Goal,MORE,4.5,0.026511170323023525,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ryan Strome,CGY,Shots on Goal,MORE,3.5,0.06807297583904859,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ryan Strome,CGY,Shots on Goal,MORE,2.5,0.16327793360446086,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ryan Strome,CGY,Shots on Goal,MORE,1.5,0.35578467936647706,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Ryan Strome,CGY,Shots on Goal,MORE,0.5,0.6710800932368042,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikael Backlund,CGY,Shots on Goal,MORE,4.5,0.08135120696394238,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikael Backlund,CGY,Shots on Goal,MORE,3.5,0.1799238033612427,3.0,0,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikael Backlund,CGY,Shots on Goal,MORE,2.5,0.3537274585252763,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikael Backlund,CGY,Shots on Goal,MORE,1.5,0.6014113395774231,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
+NHL,Mikael Backlund,CGY,Shots on Goal,MORE,0.5,0.8565323469565471,3.0,1,GRADED,2026-12-26 21:00:00,nhl-shots-toi-nb-1,Model target
 NBA,Zaccharie Risacher,DAL,Rebounds,MORE,7.5,0.1517108558112812,2.0,0,GRADED,2026-12-26 19:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Zaccharie Risacher,DAL,Rebounds,MORE,5.5,0.41382594341800494,2.0,0,GRADED,2026-12-26 19:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Zaccharie Risacher,DAL,Rebounds,MORE,3.5,0.7580205431279596,2.0,0,GRADED,2026-12-26 19:00:00,nba-counts-minutes-nb-1,Model target
@@ -511,6 +870,29 @@ NHL,Charlie Coyle,CBJ,Shots on Goal,MORE,3.5,0.1581956166868741,0.0,0,GRADED,202
 NHL,Charlie Coyle,CBJ,Shots on Goal,MORE,2.5,0.3258928220415055,0.0,0,GRADED,2026-12-26 19:00:00,nhl-shots-toi-nb-1,Model target
 NHL,Charlie Coyle,CBJ,Shots on Goal,MORE,1.5,0.576106877003202,0.0,0,GRADED,2026-12-26 19:00:00,nhl-shots-toi-nb-1,Model target
 NHL,Charlie Coyle,CBJ,Shots on Goal,MORE,0.5,0.8442587499698365,0.0,0,GRADED,2026-12-26 19:00:00,nhl-shots-toi-nb-1,Model target
+NFL,Austin Ekeler,WAS,Rush Yards,MORE,15.5,0.6420407048907968,9.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Austin Ekeler,WAS,Rush + Receiving Yards,MORE,26.5,0.6173723327193584,25.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Austin Ekeler,WAS,Receptions,MORE,1.5,0.39370698135782534,1.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Austin Ekeler,WAS,Receiving Yards,MORE,7.5,0.4833865790117016,16.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Stefon Diggs,WAS,Receptions,MORE,4.5,0.46426262786132,1.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Stefon Diggs,WAS,Receptions,MORE,3.5,0.532163280831159,1.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Stefon Diggs,WAS,Receiving Yards,MORE,42.5,0.5799288630155327,7.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Stefon Diggs,WAS,Receiving Yards,MORE,41.5,0.5893432499124993,7.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Stefon Diggs,WAS,Receiving Yards,MORE,40.5,0.598366499293961,7.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,246.5,0.5985104340934981,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,245.5,0.6019392364028461,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,244.5,0.6053755372756743,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,243.5,0.6086833192388034,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,242.5,0.6120310463780058,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,241.5,0.6153502451065112,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Yards,MORE,240.5,0.618640242974896,231.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass TDs,MORE,1.5,0.5,0.0,0,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Completions,MORE,23.5,0.5885502174559448,27.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Completions,MORE,22.5,0.6259796503778106,27.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Attempts,MORE,34.5,0.6097742124383958,36.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Attempts,MORE,33.5,0.6396974165362777,36.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Pass Attempts,MORE,32.5,0.6667216682282894,36.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
+NFL,Kirk Cousins,MIN,Interceptions,MORE,0.5,0.7142857142857143,1.0,1,GRADED,2026-12-26 19:00:00,nfl-public-board-upstream-v1,Model target
 NBA,Collin Murray-Boyles,TOR,Rebounds,MORE,7.5,0.3828741892123777,9.0,1,GRADED,2026-12-26 18:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Collin Murray-Boyles,TOR,Rebounds,MORE,5.5,0.6335858719341338,9.0,1,GRADED,2026-12-26 18:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Collin Murray-Boyles,TOR,Rebounds,MORE,3.5,0.8620370439505081,9.0,1,GRADED,2026-12-26 18:00:00,nba-counts-minutes-nb-1,Model target
@@ -1765,6 +2147,36 @@ NBA,T.J. McConnell,IND,3-Pointers Made,MORE,3.5,0.01,0.0,0,GRADED,2026-12-26 16:
 NBA,T.J. McConnell,IND,3-Pointers Made,MORE,2.5,0.01,0.0,0,GRADED,2026-12-26 16:00:00,nba-counts-minutes-nb-1,Model target
 NBA,T.J. McConnell,IND,3-Pointers Made,MORE,1.5,0.025942931477323183,0.0,0,GRADED,2026-12-26 16:00:00,nba-counts-minutes-nb-1,Model target
 NBA,T.J. McConnell,IND,3-Pointers Made,MORE,0.5,0.17759304562793743,0.0,0,GRADED,2026-12-26 16:00:00,nba-counts-minutes-nb-1,Model target
+NFL,Mike Gesicki,CIN,Receptions,MORE,1.5,0.4053342077714531,1.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Mike Gesicki,CIN,Receiving Yards,MORE,23.5,0.42154259315220366,11.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Mike Gesicki,CIN,Receiving Yards,MORE,22.5,0.4287880963860246,11.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Mike Gesicki,CIN,Receiving Yards,MORE,21.5,0.43610643706153135,11.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,58.5,0.23807652432348148,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,27.5,0.46055384047124587,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,26.5,0.4718846350134532,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,25.5,0.4832860593259731,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,24.5,0.4947296350324555,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,23.5,0.5061867254133524,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Yards,MORE,22.5,0.5176279855922471,137.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Attempts,MORE,6.5,0.5287129461474139,20.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush Attempts,MORE,14.5,0.22527198177665791,20.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,86.5,0.23104880919317386,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,39.5,0.44374227831337365,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,37.5,0.4592993056257381,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,36.5,0.46715602328701483,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,35.5,0.47505250516234676,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,34.5,0.48297928593163075,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Rush + Receiving Yards,MORE,33.5,0.49092679242692483,166.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Receptions,MORE,3.5,0.15308403070630963,3.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Receptions,MORE,1.5,0.333420840364996,3.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Receiving Yards,MORE,8.5,0.4265502627579018,29.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Receiving Yards,MORE,7.5,0.4360549861727088,29.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Samaje Perine,CIN,Receiving Yards,MORE,24.5,0.2854473152134347,29.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Laquon Treadwell,IND,Receptions,MORE,2.5,0.3165664363523376,2.0,0,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Laquon Treadwell,IND,Receiving Yards,MORE,32.5,0.30491214385772636,33.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Laquon Treadwell,IND,Receiving Yards,MORE,31.5,0.316112325148896,33.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Laquon Treadwell,IND,Receiving Yards,MORE,30.5,0.32753054998858844,33.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
+NFL,Laquon Treadwell,IND,Receiving Yards,MORE,29.5,0.3392483045197969,33.0,1,GRADED,2026-12-26 15:30:00,nfl-public-board-upstream-v1,Model target
 NBA,Christian Anderson,CHA,Rebounds,MORE,7.5,0.020915694024208342,1.0,0,GRADED,2026-12-26 14:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Christian Anderson,CHA,Rebounds,MORE,5.5,0.07528484460803053,1.0,0,GRADED,2026-12-26 14:30:00,nba-counts-minutes-nb-1,Model target
 NBA,Christian Anderson,CHA,Rebounds,MORE,3.5,0.23749238918388382,1.0,0,GRADED,2026-12-26 14:30:00,nba-counts-minutes-nb-1,Model target
@@ -4587,415 +4999,3 @@ NBA,Matisse Thybulle,LAL,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,
 NBA,Matisse Thybulle,LAL,Assists,MORE,3.5,0.020752376679311513,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Matisse Thybulle,LAL,Assists,MORE,1.5,0.23889046895654187,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
 NBA,Matisse Thybulle,LAL,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,3-Pointers Made,MORE,4.5,0.010879366864464224,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,3-Pointers Made,MORE,3.5,0.04375939886016533,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,3-Pointers Made,MORE,2.5,0.14441579811306016,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,3-Pointers Made,MORE,1.5,0.37552211315290307,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Matisse Thybulle,LAL,3-Pointers Made,MORE,0.5,0.7292676557295819,0.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,7.5,0.015210328289193997,5.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,5.5,0.09863930900650664,5.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,3.5,0.38400704812664244,5.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,1.5,0.8207522680549284,5.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Rebounds,MORE,9.5,0.01,5.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,34.5,0.01,11.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,29.5,0.01,11.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,24.5,0.01,11.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,19.5,0.02507585290935177,11.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,14.5,0.15938594581988097,11.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Points,MORE,9.5,0.5565604675015752,11.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Assists,MORE,7.5,0.01,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Assists,MORE,5.5,0.02806915939289545,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Assists,MORE,3.5,0.17069054543741535,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Assists,MORE,1.5,0.6026257364394102,4.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,Assists,MORE,9.5,0.01,4.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,3-Pointers Made,MORE,4.5,0.034849322024727014,1.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,3-Pointers Made,MORE,3.5,0.10522657988122552,1.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,3-Pointers Made,MORE,2.5,0.26354050070425183,1.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,3-Pointers Made,MORE,1.5,0.5306363455451835,1.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Cameron Johnson,DEN,3-Pointers Made,MORE,0.5,0.8310529269820943,1.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,7.5,0.8599133949556039,6.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,5.5,0.9578373750268582,6.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,3.5,0.99,6.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,1.5,0.99,6.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,11.5,0.48412295786011694,6.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Rebounds,MORE,9.5,0.6902845207311207,6.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,34.5,0.08604167356846382,14.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,29.5,0.2217193492642191,14.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,24.5,0.4555933118522625,14.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,19.5,0.7310318706390371,14.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,14.5,0.9255606462195745,14.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Points,MORE,9.5,0.99,14.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Assists,MORE,7.5,0.6844202714878058,10.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Assists,MORE,5.5,0.8712302584992622,10.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Assists,MORE,3.5,0.9701844628667481,10.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Assists,MORE,1.5,0.99,10.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,Assists,MORE,9.5,0.45814216635332405,10.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,3-Pointers Made,MORE,4.5,0.010523185394331946,2.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,3-Pointers Made,MORE,3.5,0.04266443261716435,2.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,3-Pointers Made,MORE,2.5,0.14189119003183892,2.0,0,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,3-Pointers Made,MORE,1.5,0.3716415164294793,2.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Nikola Jokic,DEN,3-Pointers Made,MORE,0.5,0.7262851888630464,2.0,1,GRADED,2026-12-23 21:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,7.5,0.16917890128036328,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,5.5,0.3535077081287735,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,3.5,0.6259111645143439,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,1.5,0.8919763086566546,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,11.5,0.027475093515250792,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Rebounds,MORE,9.5,0.07149644227392316,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,34.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,29.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,24.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,19.5,0.013656723624084655,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,14.5,0.04993933755375546,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Points,MORE,9.5,0.16969526149927328,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Assists,MORE,3.5,0.05528529950980643,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Assists,MORE,1.5,0.41289646201788743,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,3-Pointers Made,MORE,4.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,3-Pointers Made,MORE,3.5,0.02381938742363454,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,3-Pointers Made,MORE,2.5,0.07603365619864444,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,3-Pointers Made,MORE,1.5,0.21932263592307888,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Ryan Dunn,PHX,3-Pointers Made,MORE,0.5,0.5396772211771202,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,7.5,0.09632939391344408,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,5.5,0.31408700089283104,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,3.5,0.6716037409943557,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,1.5,0.9422101931904442,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,11.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Rebounds,MORE,9.5,0.02030919366249262,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,34.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,29.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,24.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,19.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,14.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Points,MORE,9.5,0.10525442438417021,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Assists,MORE,7.5,0.01,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Assists,MORE,5.5,0.05056528120514592,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Assists,MORE,3.5,0.24756678430064571,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Assists,MORE,1.5,0.6972370171480313,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Oso Ighodaro,PHX,Assists,MORE,9.5,0.01,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,7.5,0.03475230305737209,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,5.5,0.16579287403875753,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,3.5,0.4958995550471905,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,1.5,0.8776193427953796,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,11.5,0.01,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Rebounds,MORE,9.5,0.01,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,34.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,29.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,24.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,19.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,14.5,0.014468613352555226,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Points,MORE,9.5,0.10586131287361034,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Assists,MORE,5.5,0.010824264470204903,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Assists,MORE,3.5,0.11143715512495134,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Assists,MORE,1.5,0.5421693137238734,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,3-Pointers Made,MORE,4.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,3-Pointers Made,MORE,3.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,3-Pointers Made,MORE,2.5,0.02802466103008816,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,3-Pointers Made,MORE,1.5,0.13764494766587387,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jalen Slawson,IND,3-Pointers Made,MORE,0.5,0.4764439104825192,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,7.5,0.09220704087747122,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,5.5,0.2482053903500132,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,3.5,0.5350619493919537,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,1.5,0.8604753982775397,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,11.5,0.01,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Rebounds,MORE,9.5,0.029007520397891562,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,34.5,0.01,24.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,29.5,0.021514498394740622,24.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,24.5,0.06618761788402727,24.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,19.5,0.17845799232583004,24.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,14.5,0.4033442474584752,24.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Points,MORE,9.5,0.7190170821930393,24.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Assists,MORE,7.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Assists,MORE,5.5,0.03160925555644756,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Assists,MORE,3.5,0.19860249889449544,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Assists,MORE,1.5,0.6573863021286553,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,Assists,MORE,9.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,3-Pointers Made,MORE,4.5,0.09032776883067861,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,3-Pointers Made,MORE,3.5,0.18721761696773287,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,3-Pointers Made,MORE,2.5,0.35295764465101376,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,3-Pointers Made,MORE,1.5,0.5896425888934486,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Aaron Nesmith,IND,3-Pointers Made,MORE,0.5,0.8437084120671177,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,7.5,0.012784164347697136,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,5.5,0.08762661537034744,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,3.5,0.3601683232792393,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,1.5,0.8052466419389346,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Rebounds,MORE,9.5,0.01,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,34.5,0.017431175660439724,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,29.5,0.04899555545537504,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,24.5,0.12462286988204496,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,19.5,0.2788242492141384,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,14.5,0.5280239366099189,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Points,MORE,9.5,0.808247639167533,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Assists,MORE,7.5,0.5753243294971617,9.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Assists,MORE,5.5,0.8079195069169394,9.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Assists,MORE,3.5,0.9506870808773894,9.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Assists,MORE,1.5,0.99,9.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,Assists,MORE,9.5,0.3364484447578465,9.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,3-Pointers Made,MORE,4.5,0.0536962097011382,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,3-Pointers Made,MORE,3.5,0.1433023159409038,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,3-Pointers Made,MORE,2.5,0.32148478923538715,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,3-Pointers Made,MORE,1.5,0.5896572857125176,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Andrew Nembhard,IND,3-Pointers Made,MORE,0.5,0.8612194689027675,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,7.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,5.5,0.025532477526818642,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,3.5,0.14458658064674057,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,1.5,0.5373090286433009,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,11.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Rebounds,MORE,9.5,0.01,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,34.5,0.01,11.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,29.5,0.01,11.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,24.5,0.02100886533218993,11.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,19.5,0.0466797455174498,11.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,14.5,0.10322517446489643,11.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Points,MORE,9.5,0.22650162530253581,11.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Assists,MORE,7.5,0.029250050043197584,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Assists,MORE,5.5,0.08180493184682103,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Assists,MORE,3.5,0.2172504219535082,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Assists,MORE,1.5,0.5247710984178734,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,Assists,MORE,9.5,0.010122034357550436,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,3-Pointers Made,MORE,4.5,0.01,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,3-Pointers Made,MORE,3.5,0.014865501255189706,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,3-Pointers Made,MORE,2.5,0.03996876057083776,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,3-Pointers Made,MORE,1.5,0.10951246762372069,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jamaree Bouyea,PHX,3-Pointers Made,MORE,0.5,0.3116037420858553,1.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,7.5,0.12563399584077717,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,5.5,0.3708425168371733,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,3.5,0.7242553767308632,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,1.5,0.9569603381089405,3.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,11.5,0.01,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Rebounds,MORE,9.5,0.02918137496533113,3.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,34.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,29.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,24.5,0.011325260637045309,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,19.5,0.03845162950439818,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,14.5,0.11994726386095,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Points,MORE,9.5,0.32792756425886715,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Assists,MORE,7.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Assists,MORE,5.5,0.04561169098706974,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Assists,MORE,3.5,0.2201010129366684,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Assists,MORE,1.5,0.6534836021621748,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,Assists,MORE,9.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,3-Pointers Made,MORE,4.5,0.07056975779359265,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,3-Pointers Made,MORE,3.5,0.13129178920069517,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,3-Pointers Made,MORE,2.5,0.23824060225412624,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,3-Pointers Made,MORE,1.5,0.4165939219273822,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jordan Goodwin,PHX,3-Pointers Made,MORE,0.5,0.6854401033582835,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,7.5,0.07795645844975041,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,5.5,0.2787346223277689,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,3.5,0.6391510577885006,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,1.5,0.9332673236795832,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Rebounds,MORE,9.5,0.014722747943826997,5.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,34.5,0.01,25.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,29.5,0.01,25.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,24.5,0.020287147328568067,25.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,19.5,0.09038304495711369,25.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,14.5,0.3004413065825402,25.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Points,MORE,9.5,0.6760434237640283,25.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Assists,MORE,5.5,0.041766086420773285,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Assists,MORE,3.5,0.18174429369006273,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Assists,MORE,1.5,0.5678534689208747,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,3-Pointers Made,MORE,4.5,0.06766299040188373,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,3-Pointers Made,MORE,3.5,0.1372437358110461,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,3-Pointers Made,MORE,2.5,0.26381552677208897,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,3-Pointers Made,MORE,1.5,0.47035906771617353,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Obi Toppin,IND,3-Pointers Made,MORE,0.5,0.7498644548162114,5.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,7.5,0.43536897827605836,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,5.5,0.7275806046079666,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,3.5,0.9294193465747196,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,1.5,0.99,4.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,11.5,0.06438019685130325,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Rebounds,MORE,9.5,0.19346599859037727,4.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,34.5,0.01,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,29.5,0.01,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,24.5,0.05773618436808281,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,19.5,0.24227289230576154,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,14.5,0.6127850043922985,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Points,MORE,9.5,0.9245776145224907,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Assists,MORE,7.5,0.018716586847625782,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Assists,MORE,5.5,0.10189561113642076,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Assists,MORE,3.5,0.36880715041674605,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Assists,MORE,1.5,0.7968344529407897,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,3-Pointers Made,MORE,4.5,0.04280615982608005,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,3-Pointers Made,MORE,3.5,0.12260184297123966,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,3-Pointers Made,MORE,2.5,0.2920050773725924,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,3-Pointers Made,MORE,1.5,0.561732599224573,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Miles Bridges,PHX,3-Pointers Made,MORE,0.5,0.8480432917821239,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,7.5,0.22053474277218876,8.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,5.5,0.4998182948666777,8.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,3.5,0.8095907027505926,8.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,1.5,0.9742026621750918,8.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,11.5,0.01729698117376033,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Rebounds,MORE,9.5,0.07100220462926166,8.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,34.5,0.02340957099913732,20.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,29.5,0.10694829846050313,20.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,24.5,0.33078260086387457,20.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,19.5,0.6715740272609367,20.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,14.5,0.9236096364931106,20.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Points,MORE,9.5,0.99,20.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Assists,MORE,7.5,0.024650828411645787,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Assists,MORE,5.5,0.13511258092563527,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Assists,MORE,3.5,0.451300352573921,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Assists,MORE,1.5,0.8581057048134184,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,Assists,MORE,9.5,0.01,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,3-Pointers Made,MORE,4.5,0.027041997531857542,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,3-Pointers Made,MORE,3.5,0.0870611288014651,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,3-Pointers Made,MORE,2.5,0.23182823904075245,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,3-Pointers Made,MORE,1.5,0.4937136882764164,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Pascal Siakam,IND,3-Pointers Made,MORE,0.5,0.8095496467249075,1.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,7.5,0.03645426652568784,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,5.5,0.1562570633686643,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,3.5,0.45870756537610713,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,1.5,0.8477076258149139,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,11.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Rebounds,MORE,9.5,0.01,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,34.5,0.20202868982221078,26.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,29.5,0.38938487645376174,26.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,24.5,0.6276213528265792,26.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,19.5,0.8416965336246466,26.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,14.5,0.9619312770872217,26.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Points,MORE,9.5,0.99,26.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Assists,MORE,7.5,0.22353795117534037,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Assists,MORE,5.5,0.4994842464763014,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Assists,MORE,3.5,0.8066436354604594,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Assists,MORE,1.5,0.9730324853509705,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,Assists,MORE,9.5,0.0739931427862317,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,3-Pointers Made,MORE,4.5,0.0870225876793369,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,3-Pointers Made,MORE,3.5,0.20227248372802042,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,3-Pointers Made,MORE,2.5,0.4008171801172944,2.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,3-Pointers Made,MORE,1.5,0.6617689780878371,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Devin Booker,PHX,3-Pointers Made,MORE,0.5,0.8944297221934598,2.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,7.5,0.04261874920449815,7.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,5.5,0.19165569850264308,7.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,3.5,0.5363779276857034,7.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,1.5,0.896666887021089,7.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,11.5,0.01,7.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Rebounds,MORE,9.5,0.01,7.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,34.5,0.01,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,29.5,0.01721012264025923,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,24.5,0.06447658017737656,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,19.5,0.197739830341226,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,14.5,0.4681253759078563,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Points,MORE,9.5,0.8016547201734092,6.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Assists,MORE,7.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Assists,MORE,5.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Assists,MORE,3.5,0.03240964593711615,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Assists,MORE,1.5,0.33163334215692264,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,Assists,MORE,9.5,0.01,0.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,3-Pointers Made,MORE,4.5,0.07540531067985079,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,3-Pointers Made,MORE,3.5,0.14895021413292775,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,3-Pointers Made,MORE,2.5,0.2791985864090789,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,3-Pointers Made,MORE,1.5,0.48636850517279573,1.0,0,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Kelly Oubre Jr.,IND,3-Pointers Made,MORE,0.5,0.7601106263258002,1.0,1,GRADED,2026-12-23 20:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,7.5,0.032513358159804384,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,5.5,0.08850575389356796,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,3.5,0.22873902385641598,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,1.5,0.5377489119378933,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Rebounds,MORE,9.5,0.011557662489339648,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,34.5,0.01,10.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,29.5,0.01793236239797502,10.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,24.5,0.04633365704402059,10.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,19.5,0.11302321408119675,10.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,14.5,0.2542476984190326,10.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Points,MORE,9.5,0.5066441500652028,10.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Assists,MORE,7.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Assists,MORE,5.5,0.0186678582681582,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Assists,MORE,3.5,0.1454158338258641,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Assists,MORE,1.5,0.5863174571305013,3.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,Assists,MORE,9.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,3-Pointers Made,MORE,4.5,0.1537834915898303,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,3-Pointers Made,MORE,3.5,0.2530859460552185,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,3-Pointers Made,MORE,2.5,0.39997072826679014,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,3-Pointers Made,MORE,1.5,0.5977057059892948,2.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Bennett Stirtz,OKC,3-Pointers Made,MORE,0.5,0.8233285019379029,2.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,7.5,0.11586941068435719,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,5.5,0.2976965232061213,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,3.5,0.5999507596474548,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,1.5,0.8958771906126931,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,11.5,0.010391337375385445,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Rebounds,MORE,9.5,0.03735177555985292,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,34.5,0.011514048986301595,24.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,29.5,0.039799893428131505,24.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,24.5,0.11882780778232638,24.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,19.5,0.29483534244528253,24.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,14.5,0.5794364623412254,24.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Points,MORE,9.5,0.8629435389279752,24.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Assists,MORE,7.5,0.15632692689983052,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Assists,MORE,5.5,0.40031984601673876,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Assists,MORE,3.5,0.7312615795258107,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Assists,MORE,1.5,0.9543426132363358,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,Assists,MORE,9.5,0.04536456106473763,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,3-Pointers Made,MORE,4.5,0.04592288560634594,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,3-Pointers Made,MORE,3.5,0.09815365178426239,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,3-Pointers Made,MORE,2.5,0.20116349682721113,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,3-Pointers Made,MORE,1.5,0.38789396205679383,2.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jeremiah Fears,NO,3-Pointers Made,MORE,0.5,0.6792701263453373,2.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,7.5,0.2694509362027685,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,5.5,0.5624336399541878,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,3.5,0.8492012276943826,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,1.5,0.9820168021423998,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,11.5,0.024684520582471614,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Rebounds,MORE,9.5,0.09410144872721171,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,34.5,0.01,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,29.5,0.01,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,24.5,0.01,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,19.5,0.01,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,14.5,0.01,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Points,MORE,9.5,0.053543178435204175,2.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Assists,MORE,7.5,0.01,4.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Assists,MORE,5.5,0.01,4.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Assists,MORE,3.5,0.0356345877215255,4.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Assists,MORE,1.5,0.34501068811659763,4.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Yves Missi,NO,Assists,MORE,9.5,0.01,4.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,7.5,0.34915779247923295,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,5.5,0.6333410774952333,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,3.5,0.8798326814174712,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,1.5,0.9859853304497027,6.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,11.5,0.04947822525099976,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Rebounds,MORE,9.5,0.1480065352107387,6.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,34.5,0.01,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,29.5,0.01,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,24.5,0.01,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,19.5,0.021886667158704354,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,14.5,0.16741807728739055,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Points,MORE,9.5,0.6049484229305873,7.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Assists,MORE,7.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Assists,MORE,5.5,0.0448280345942893,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Assists,MORE,3.5,0.21319164507584576,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Assists,MORE,1.5,0.6398356981278488,3.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,Assists,MORE,9.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,3-Pointers Made,MORE,4.5,0.01,1.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,3-Pointers Made,MORE,3.5,0.01,1.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,3-Pointers Made,MORE,2.5,0.02712022864964936,1.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,3-Pointers Made,MORE,1.5,0.08872065042543453,1.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Derik Queen,NO,3-Pointers Made,MORE,0.5,0.2933111304550352,1.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,7.5,0.0442310424885084,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,5.5,0.13765029615024704,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,3.5,0.3614890038232751,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,1.5,0.7325240445447695,5.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,11.5,0.01,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Rebounds,MORE,9.5,0.012636304974175228,5.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,34.5,0.010084772367370376,22.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,29.5,0.03661374621797242,22.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,24.5,0.11379035007579374,22.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,19.5,0.29067490482971614,22.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,14.5,0.580506508318217,22.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Points,MORE,9.5,0.8670588002257933,22.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Assists,MORE,7.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Assists,MORE,5.5,0.01380398451924314,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Assists,MORE,3.5,0.12061344740799118,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Assists,MORE,1.5,0.5447766410493567,3.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,Assists,MORE,9.5,0.01,3.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,3-Pointers Made,MORE,4.5,0.16400624543054076,4.0,0,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,3-Pointers Made,MORE,3.5,0.28024850563967685,4.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,3-Pointers Made,MORE,2.5,0.448810442942453,4.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
-NBA,Jared McCain,OKC,3-Pointers Made,MORE,1.5,0.6608005719995051,4.0,1,GRADED,2026-12-23 19:00:00,nba-counts-minutes-nb-1,Model target
